@@ -5,6 +5,7 @@ FROM nginx:1.27-alpine
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY index.html test.html fire-assessment.html history.html styles.css /usr/share/nginx/html/
 COPY amendment3/ /usr/share/nginx/html/amendment3/
+COPY pac/ /usr/share/nginx/html/pac/
 COPY eboard/ /usr/share/nginx/html/eboard/
 COPY assets/ /usr/share/nginx/html/assets/
 

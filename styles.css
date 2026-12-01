@@ -2536,3 +2536,187 @@ body.contact-card-only > * {
     gap: 0.25rem;
   }
 }
+
+/* =========================================================
+   Heroes in Politics PAC page
+   Palette and type apply inside .pac-page main content.
+   Site header and footer stay on the existing Local 727 styles.
+   ========================================================= */
+
+.pac-page {
+  --pac-red: #D2202A;
+  --pac-gold: #FAC423;
+  --pac-black: #111111;
+  --pac-navy: #0F2340;
+  --pac-smoke: #EDEDEA;
+  --pac-display: "Roboto Slab", "Times New Roman", serif;
+  --pac-body: "Source Sans 3", "Inter", system-ui, sans-serif;
+  background: var(--pac-smoke);
+  color: var(--pac-black);
+}
+
+.pac-page .pac-hero,
+.pac-page .pac-story,
+.pac-page .pac-close,
+.pac-page .pac-disclaimer {
+  font-family: var(--pac-body);
+}
+
+.pac-hero {
+  background: var(--pac-smoke);
+  padding: 3.5rem 0 3.75rem;
+}
+
+.pac-hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 760px;
+}
+
+.pac-credit {
+  margin: 0 0 1.25rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--pac-navy);
+}
+
+.pac-logo-panel {
+  width: 100%;
+  max-width: 640px;
+  padding: 2.25rem 2rem;
+  background: #FFFFFF;
+  border-top: 4px solid var(--pac-red);
+  box-shadow: 0 1px 0 rgba(17, 17, 17, 0.04);
+}
+
+.pac-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pac-hero h1 {
+  margin: 1.75rem 0 0.85rem;
+  font-family: var(--pac-display);
+  font-weight: 800;
+  font-size: clamp(1.7rem, 4vw, 2.55rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--pac-black);
+}
+
+.pac-purpose {
+  margin: 0;
+  max-width: 36rem;
+  font-size: 1.15rem;
+  line-height: 1.55;
+  font-weight: 400;
+  color: #333333;
+}
+
+.pac-story {
+  background: #FFFFFF;
+  padding: 4rem 0;
+  border-top: 1px solid rgba(17, 17, 17, 0.08);
+}
+
+.pac-story-inner {
+  max-width: 720px;
+}
+
+.pac-story h2,
+.pac-close h2,
+.pac-lines-heading {
+  margin: 0 0 1.25rem;
+  font-family: var(--pac-display);
+  font-weight: 800;
+  font-size: clamp(1.55rem, 3vw, 2.1rem);
+  line-height: 1.2;
+  color: var(--pac-black);
+}
+
+.pac-story p,
+.pac-close p {
+  margin: 0 0 1.15rem;
+  font-size: 1.12rem;
+  line-height: 1.7;
+  color: #222222;
+}
+
+.pac-story p:last-child,
+.pac-close p:last-child {
+  margin-bottom: 0;
+}
+
+.pac-lines {
+  background: var(--pac-navy);
+  color: #FFFFFF;
+  padding: 3.5rem 0;
+}
+
+.pac-lines-heading {
+  color: #FFFFFF;
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.pac-line-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.pac-line-list li {
+  margin: 0;
+  padding: 0.95rem 1.15rem;
+  text-align: center;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-weight: 600;
+  font-size: clamp(1rem, 2.4vw, 1.25rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  border-bottom: 2px solid var(--pac-gold);
+}
+
+.pac-close {
+  background: var(--pac-smoke);
+  padding: 4rem 0 3.5rem;
+}
+
+.pac-close-inner {
+  max-width: 720px;
+}
+
+.pac-disclaimer {
+  background: #FFFFFF;
+  border-top: 1px solid rgba(17, 17, 17, 0.12);
+  padding: 1.15rem 1.25rem 1.35rem;
+  text-align: center;
+}
+
+.pac-disclaimer p {
+  margin: 0 auto;
+  max-width: 720px;
+  font-family: var(--pac-body);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #333333;
+}
+
+@media (max-width: 720px) {
+  .pac-hero { padding: 2.5rem 0 2.75rem; }
+  .pac-logo-panel { padding: 1.5rem 1.15rem; }
+  .pac-story,
+  .pac-close { padding: 2.75rem 0; }
+  .pac-lines { padding: 2.5rem 0; }
+}
