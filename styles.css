@@ -2699,9 +2699,8 @@ body.contact-card-only > * {
 
 .pac-disclaimer {
   background: #FFFFFF;
-  border-top: 3px solid var(--pac-gold);
-  border-bottom: 3px solid var(--pac-gold);
-  padding: 1.35rem 1.25rem;
+  border-top: 1px solid rgba(17, 17, 17, 0.12);
+  padding: 1.15rem 1.25rem 1.35rem;
   text-align: center;
 }
 
@@ -2711,16 +2710,7 @@ body.contact-card-only > * {
   font-family: var(--pac-body);
   font-size: 0.95rem;
   line-height: 1.55;
-  color: var(--pac-black);
-}
-
-.pac-disclaimer-flag {
-  margin-bottom: 0.4rem !important;
-  font-weight: 600;
-  color: var(--pac-red);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  font-size: 0.78rem !important;
+  color: #333333;
 }
 
 @media (max-width: 720px) {

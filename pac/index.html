@@ -93,18 +93,32 @@
         </p>
       </div>
     </section>
+
+    <!--
+      DONATION FORM EMBED (not live yet).
+      When the treasurer or counsel provides the approved processor embed code,
+      place it inside #pac-donate .pac-donate-embed and remove the hidden attribute
+      on #pac-donate. Do not add a donation link or contribution amounts until
+      that embed is confirmed.
+    -->
+    <section id="pac-donate" hidden>
+      <div class="container">
+        <div class="pac-donate-embed">
+          <!-- Processor embed goes here. -->
+        </div>
+      </div>
+    </section>
   </main>
 
   <!--
-    PLACEHOLDER: The "Paid for by" disclaimer below is not final legal language.
-    Exact wording must be confirmed by the PAC treasurer or counsel before this
-    is treated as complete. Drive filings spell the registered committee name as
-    "Heroes in Politics" (lowercase "in"). Use that spelling in the confirmed
-    disclaimer, even if the logo uses "In".
+    Disclaimer source: Florida Division of Elections Committee Tracking System,
+    account 74321, status Active, retrieved 2026-12-01.
+    https://dos.elections.myflorida.com/committees/ComDetail.asp?account=74321
+    Wording follows Fla. Stat. 106.143 format: Paid by [committee name], [address].
+    Registered name uses lowercase "in".
   -->
-  <aside class="pac-disclaimer" aria-label="Disclaimer placeholder">
-    <p class="pac-disclaimer-flag">Placeholder: Paid for by disclaimer pending treasurer or counsel confirmation</p>
-    <p>Paid for by [COMMITTEE LEGAL NAME], [MAILING ADDRESS]. [ANY ADDITIONAL REQUIRED WORDING, CONFIRMED BY TREASURER OR COUNSEL]</p>
+  <aside class="pac-disclaimer" aria-label="Paid by disclaimer">
+    <p>Paid by Heroes in Politics, 2801 Tuxedo Avenue, West Palm Beach, FL 33405.</p>
   </aside>
 
   <footer class="site-footer">
